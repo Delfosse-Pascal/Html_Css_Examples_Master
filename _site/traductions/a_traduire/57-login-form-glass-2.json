@@ -1,0 +1,75 @@
+{
+ "projet": "57-login-form-glass-2",
+ "titre_auteur": "登录表单玻璃特效2",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Glassmorphism Login Form",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "登录表单",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "用户名：",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "密码：",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "登录",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

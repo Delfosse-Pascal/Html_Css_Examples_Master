@@ -1,0 +1,98 @@
+{
+ "projet": "07-3d-cubic-images",
+ "titre_auteur": "3D立方体照片墙",
+ "fichiers": [
+  "index.html",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "前",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "右",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "左",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s5",
+   "t": "下",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s6",
+   "t": "上",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s7",
+   "t": "后",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "右边图片",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

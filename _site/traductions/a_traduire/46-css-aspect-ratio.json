@@ -1,0 +1,53 @@
+{
+ "projet": "46-css-aspect-ratio",
+ "titre_auteur": "CSS 设置宽高比",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CSS aspect ratio",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "aspect-ratio: 16 / 9;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "不加就是原始纵横比",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "aspect-ratio: 1 / 1;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

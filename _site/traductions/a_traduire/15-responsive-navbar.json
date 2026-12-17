@@ -1,0 +1,364 @@
+{
+ "projet": "15-responsive-navbar",
+ "titre_auteur": "响应式全屏导航",
+ "fichiers": [
+  "index.html",
+  "index.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "响应式导航菜单",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "峰华前端",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "首页",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "关于我",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "我的作品",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "我的简历",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "我的博客",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "获取汉堡按钮",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "获取导航菜单",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "获取菜单项",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s11",
+   "t": "注册监听",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s12",
+   "t": "汉堡按钮",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "导航菜单开关",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "菜单项动画",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "如果已添加animation,先取消",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "0.3s ease-in slideIn forwards ${index * 0.1 +\n        0.3}s",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "item.style.animation = \"\";\n    } else {\n      item.style.animation = `⟦…⟧`;\n    }\n  });\n});\n"
+  },
+  {
+   "id": "s17",
+   "t": "左右padding",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "占一半宽度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "占令一半宽度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "最宽550px",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "设置汉堡按钮三层条",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "屏幕适配",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s23",
+   "t": "小屏幕菜单显示位置为右侧抽屉形式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s24",
+   "t": "动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "菜单打开时，滑到初始位置",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s26",
+   "t": "每个菜单项默认看不到，向右移动20象素",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "上下间距",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s28",
+   "t": "汉堡按钮被点开时，设置按钮过渡",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "第一条线旋转45度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s30",
+   "t": "第三条线旋转-45度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s31",
+   "t": "中间线向右移动并变为透明",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s32",
+   "t": "菜单项滑入动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

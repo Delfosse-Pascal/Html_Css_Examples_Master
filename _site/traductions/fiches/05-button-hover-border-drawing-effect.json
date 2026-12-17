@@ -1,0 +1,6 @@
+{
+ "titre": "Bordure qui se dessine au survol",
+ "famille": "boutons",
+ "description": "Au survol, un trait rouge s’allonge et fait le tour du bouton jusqu’à en dessiner tout le cadre. Le contour est un rectangle SVG dont le pointillé (stroke-dasharray) est animé en CSS.",
+ "conseil": "Passez la souris sur le bouton."
+}

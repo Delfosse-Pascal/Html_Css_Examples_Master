@@ -1,0 +1,6 @@
+{
+ "titre": "Charger des données avec fetch",
+ "famille": "api",
+ "description": "La page interroge l’API de démonstration JSONPlaceholder avec fetch() et async/await, puis construit en JavaScript une liste de liens à partir des articles reçus (titres factices en pseudo-latin).",
+ "conseil": "Ouvrez la démo avec une connexion Internet et parcourez la liste chargée."
+}

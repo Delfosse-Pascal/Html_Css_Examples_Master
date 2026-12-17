@@ -1,0 +1,6 @@
+{
+ "titre": "Effet machine à écrire",
+ "famille": "effets",
+ "description": "Des phrases s’écrivent lettre par lettre puis s’effacent, suivies d’un curseur clignotant. JavaScript (requestAnimationFrame) ajoute ou retire un caractère à un rythme irrégulier pour imiter une vraie frappe.",
+ "conseil": "Regardez les phrases se taper puis s’effacer en boucle."
+}

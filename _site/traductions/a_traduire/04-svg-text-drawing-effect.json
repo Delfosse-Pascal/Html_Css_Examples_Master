@@ -1,0 +1,65 @@
+{
+ "projet": "04-svg-text-drawing-effect",
+ "titre_auteur": "文本绘制及渐变特效",
+ "fichiers": [
+  "index.html",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Static Template",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "定义渐变颜色",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "渐变动画",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "峰华前端",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "绘画动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

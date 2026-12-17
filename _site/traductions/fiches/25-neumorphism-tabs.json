@@ -1,0 +1,6 @@
+{
+ "titre": "Onglets en néomorphisme",
+ "famille": "interfaces",
+ "description": "Un groupe d’onglets au style « néomorphisme » : les éléments semblent modelés dans le fond grâce à un jeu d’ombres claires et foncées (box-shadow, y compris inset pour l’onglet actif). Un petit script JavaScript affiche le contenu de l’onglet choisi.",
+ "conseil": "Cliquez sur les onglets pour changer de contenu."
+}

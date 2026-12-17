@@ -1,0 +1,98 @@
+{
+ "projet": "10-navigation-bar",
+ "titre_auteur": "4种不同的导航高亮指示",
+ "fichiers": [
+  "index.html",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CSS 导航条",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "首页",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "产品介绍",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "服务介绍",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "关于我们",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "联系我们",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "如果设置为inline-block，会有空隙",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "https://stackoverflow.com/questions/19038799/why-is-there-an-unexplainable-gap-between-these-inline-block-div-elements",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

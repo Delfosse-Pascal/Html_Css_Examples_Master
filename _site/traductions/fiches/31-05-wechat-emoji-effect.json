@@ -1,0 +1,6 @@
+{
+ "titre": "Émojis animés façon WeChat",
+ "famille": "effets",
+ "description": "Une fenêtre de discussion inspirée de WeChat 8.0 : les émojis envoyés s’animent en grand, et la bombe explose en faisant trembler les messages. Les animations sont des fichiers Lottie lus en JavaScript, le tremblement une animation CSS.",
+ "conseil": "Cliquez sur l’icône émoji en bas à gauche, puis choisissez la bombe ou la citrouille pour l’envoyer."
+}

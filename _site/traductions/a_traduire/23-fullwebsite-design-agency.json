@@ -1,0 +1,3854 @@
+{
+ "projet": "23-fullwebsite-design-agency",
+ "titre_auteur": "整站-科技公司首页",
+ "fichiers": [
+  "index.html",
+  "index.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "font-awesome",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "峰华科技 - 创新型网络技术企业",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "头部",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s4",
+   "t": "峰华科技",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "导航",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s6",
+   "t": "首页",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "关于我们",
+   "k": [
+    "texte",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s8",
+   "t": "成功案例",
+   "k": [
+    "texte",
+    "html-commentaire",
+    "js-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "index.js",
+    "style.css"
+   ],
+   "n": 6
+  },
+  {
+   "id": "s9",
+   "t": "服务流程",
+   "k": [
+    "texte",
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s10",
+   "t": "团队介绍",
+   "k": [
+    "texte",
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 4
+  },
+  {
+   "id": "s11",
+   "t": "公司动态",
+   "k": [
+    "texte",
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 5
+  },
+  {
+   "id": "s12",
+   "t": "折叠导航按钮",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "首页图片轮播，使用glide JS插件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "轮播轨道",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "所有轮播容器",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "单个轮播组件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "轮播标题",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "用创新点缀人生，让科技融入理想。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "科技创新大平台，智慧生活新引擎。依靠科技进步推进经济跨越式发展。用创新点缀人生，让科技融入理想。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "探索按钮",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "探索更多",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s22",
+   "t": "背景遮罩",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s23",
+   "t": "轮播图片",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s24",
+   "t": "第二张轮播",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "科技改变世界",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s26",
+   "t": "立足科学发展，着力自主创新。加速科技进步，为全市经济社会发展提供有力支撑。凝聚科技创意，成就创新梦想。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "轮播视频",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s28",
+   "t": "glide 控制按钮",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "glide 控制圆点",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s30",
+   "t": "内容容器",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s31",
+   "t": "关于我们， id用来导航菜单跳转",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s32",
+   "t": "标题",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s33",
+   "t": "补充说明区域",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s34",
+   "t": "网络公司不仅仅是提供域名注册、空间租用、网站开发、网站建设与网络营销活动策划相关的企业组织。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s35",
+   "t": "公司业务容器，栅格布局",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s36",
+   "t": "公司业务",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s37",
+   "t": "左侧业务图标",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s38",
+   "t": "右侧业务标题",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s39",
+   "t": "品牌创意",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s40",
+   "t": "右侧业务内容",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s41",
+   "t": "为企业设计独特的并能完美呈现企业价值观的视觉",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s42",
+   "t": "整合营销",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s43",
+   "t": "通过市场进入分析、制定网络营销战略、网络营销实施",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s44",
+   "t": "电子商务",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s45",
+   "t": "根据企业需求，开设不同的销售渠道，通过网上直销",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s46",
+   "t": "网页设计",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s47",
+   "t": "通过网站建设、智能建站、域名主机、企业邮箱",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s48",
+   "t": "网站优化",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s49",
+   "t": "网站推广是指将网站推广到国内各大知名网站和搜索引擎",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s50",
+   "t": "网站架设",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s51",
+   "t": "通过绑定域名和服务器，把网站展现给全世界",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s52",
+   "t": "section-bg 区域灰色背景",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s53",
+   "t": "筛选按钮",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s54",
+   "t": "全部",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s55",
+   "t": "指定要过滤的class selector，包括.",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s56",
+   "t": "WEB",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s57",
+   "t": "移动",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s58",
+   "t": "科研",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s59",
+   "t": "案例",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s60",
+   "t": "case-item样式类，web science为类别类",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s61",
+   "t": "图片",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s62",
+   "t": "网络综合公司，提供包括网络基础服务（如域名、主机、邮箱）和网络增值服务（如网站建设和推广，网站优化）等业务",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s63",
+   "t": "同关于我们",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s64",
+   "t": "需求沟通",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s65",
+   "t": "客户提出网站建设的基本需求，包括设计要求及功能要求",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s66",
+   "t": "项目评估",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s67",
+   "t": "根据客户提出的需求进行评估，估算出相应的时间与费用",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s68",
+   "t": "签订合同",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s69",
+   "t": "合作双方确认费用、工期、合作要求的基础上，双方共同签订合同",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s70",
+   "t": "提案阶段",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s71",
+   "t": "完成网站初稿DEMO设计，包括首页风格，内页风格页面",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s72",
+   "t": "制作阶段",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s73",
+   "t": "完成所有页面的设计，进行程序开发以及前后后台的页面整合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s74",
+   "t": "网站验收",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s75",
+   "t": "根据合同条款进行网站验收，并签署网站验收确认单",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s76",
+   "t": "团队成员容器",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s77",
+   "t": "团队成员",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s78",
+   "t": "成员照片",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s79",
+   "t": "成员姓名",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s80",
+   "t": "张紫齐",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s81",
+   "t": "成员职位",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s82",
+   "t": "前端工程师",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s83",
+   "t": "成员社交账号",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s84",
+   "t": "米诗艺",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s85",
+   "t": "UI设计师",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s86",
+   "t": "纪乐泉",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s87",
+   "t": "后端工程师",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s88",
+   "t": "云秋贻",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s89",
+   "t": "市场专员",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s90",
+   "t": "数据展示",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s91",
+   "t": "单个数据",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s92",
+   "t": "图标",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s93",
+   "t": "数据",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s94",
+   "t": "单位",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s95",
+   "t": "行代码",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s96",
+   "t": "个奖项",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s97",
+   "t": "位客户",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s98",
+   "t": "个项目",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s99",
+   "t": "关注公司动态，第一时间获取一手消息",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s100",
+   "t": "动态容器",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s101",
+   "t": "动态",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s102",
+   "t": "动态图片",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s103",
+   "t": "动态元数据，包括发表日期和评论数量",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s104",
+   "t": "发布日期",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s105",
+   "t": "2019年12月1日",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s106",
+   "t": "33条评论",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s107",
+   "t": "动态标题",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s108",
+   "t": "提供互联网接入的ISP公司",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s109",
+   "t": "动态内容摘要",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s110",
+   "t": "网络公司原本指的是提供网络服务的互联网内容提供商ICP公司，提供互联网接入的ISP公司，提供内容托管的IDC提供商，还有无线接入、网络游戏、网络视频、网络培训、网络销售。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s111",
+   "t": "阅读更多按钮",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s112",
+   "t": "阅读更多",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  },
+  {
+   "id": "s113",
+   "t": "底部信息",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s114",
+   "t": "底部菜单",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s115",
+   "t": "联系信息",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s116",
+   "t": "联系我们",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s117",
+   "t": "地址：中国XX省XX市XX路XX商务中心10号楼",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s118",
+   "t": "电话：+18618618611861",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s119",
+   "t": "传真：+18618618611861",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s120",
+   "t": "电子邮箱：admin@abc.com",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s121",
+   "t": "导航菜单",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s122",
+   "t": "服务概览",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s123",
+   "t": "网站建设",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s124",
+   "t": "域名购买",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s125",
+   "t": "移动应用",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s126",
+   "t": "桌面网站",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s127",
+   "t": "移动网站",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s128",
+   "t": "科研项目",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s129",
+   "t": "软件应用",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s130",
+   "t": "信息公开",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s131",
+   "t": "最近新闻",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s132",
+   "t": "最新博客",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s133",
+   "t": "帮助与支持",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s134",
+   "t": "帮助中心",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s135",
+   "t": "联系客服",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s136",
+   "t": "文档资源",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s137",
+   "t": "备案信息",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s138",
+   "t": "京ICP备 12345678901-1 号",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s139",
+   "t": "版权信息",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s140",
+   "t": "&copy; 2020 峰华科技 - 响应式网络公司官网 版权所有",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s141",
+   "t": "返回顶部按钮",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s142",
+   "t": "轮播插件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s143",
+   "t": "案例筛选组件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s144",
+   "t": "动画组件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s145",
+   "t": "流畅滑动组件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s146",
+   "t": "自定义JS文件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s147",
+   "t": "导航实例",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s148",
+   "t": "返回顶部实例",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s149",
+   "t": "窗口滚动处理",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s150",
+   "t": "固定导航",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s151",
+   "t": "显示返回顶部",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s152",
+   "t": "初始轮播",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s153",
+   "t": "获取轮播标题实例",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s154",
+   "t": "当轮播加载完成后，每个轮播完成时，加载标题动画",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s155",
+   "t": "mount.after",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "ySelectorAll(\".slide-caption\");\n// 当轮播加载完成后，每个轮播完成时，加载标题动画\nglide.on([\"⟦…⟧\", \"run.after\"], () => {\n  // 获取当前展示的轮播index\n  con"
+  },
+  {
+   "id": "s156",
+   "t": "run.after",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "slide-caption\");\n// 当轮播加载完成后，每个轮播完成时，加载标题动画\nglide.on([\"mount.after\", \"⟦…⟧\"], () => {\n  // 获取当前展示的轮播index\n  const caption = "
+  },
+  {
+   "id": "s157",
+   "t": "获取当前展示的轮播index",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s158",
+   "t": "对每个子元素进行动画",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s159",
+   "t": "透明度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s160",
+   "t": "持续时间",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s161",
+   "t": "每个子元素相继延迟400毫秒，第一个延迟300毫秒",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s162",
+   "t": "从下向上移动，每行从40到10递减，最后移动到0",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s163",
+   "t": "轮播进行前，把标题透明度设置为0，还原",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s164",
+   "t": "run.before",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "ime.stagger([40, 10]), 0]\n  });\n});\n\n// 轮播进行前，把标题透明度设置为0，还原\nglide.on(\"⟦…⟧\", () => {\n  document.querySelectorAll(\".slide-cap"
+  },
+  {
+   "id": "s165",
+   "t": "加载轮播，必须在添加事件处理函数之后",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s166",
+   "t": "初始化isotope",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s167",
+   "t": "适应行布局，每行宽度一样",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s168",
+   "t": "每个案例的class选择器",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s169",
+   "t": "percentPosition: true",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s170",
+   "t": "成功案例筛选",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s171",
+   "t": "当点击筛选按钮时",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s172",
+   "t": "data-filter",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": " let { target = {} } = e;\n  const filterOption = target.getAttribute(\"⟦…⟧\");\n  if (filterOption) {\n    // 取消其他按钮active状态\n  "
+  },
+  {
+   "id": "s173",
+   "t": "取消其他按钮active状态",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s174",
+   "t": "筛选",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s175",
+   "t": "滚动展示插件",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s176",
+   "t": "通用动画配置，从底部50象素滑出来",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s177",
+   "t": "ease-in-out",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "ion = {\n  delay: 300,\n  distance: \"50px\",\n  duration: 500,\n  easing: \"⟦…⟧\",\n  origin: \"bottom\"\n};\n// 滚动到业务流程时的展示动画，interval"
+  },
+  {
+   "id": "s178",
+   "t": "滚动到业务流程时的展示动画，interval需要单独设置，每个feature元素相继350毫秒，下同",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s179",
+   "t": "数据部分",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s180",
+   "t": "在展示之前，加载anime动画，使数据从0增长到定义好的数值",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s181",
+   "t": "center calc(50% - ${dataSectionEl.getBoundingClientRect()\n      .bottom / 5}px)",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "g: \"easeInExpo\"\n    });\n    dataSectionEl.style.backgroundPosition = `⟦…⟧`;\n  }\n});\n// 数据，背景视差滚动\nwindow.addEventListener(\"s"
+  },
+  {
+   "id": "s182",
+   "t": "数据，背景视差滚动",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s183",
+   "t": "如果在可见区域内",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s184",
+   "t": "center calc(50% - ${bottom /\n      5}px)",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "= window.innerHeight) {\n    dataSectionEl.style.backgroundPosition = `⟦…⟧`;\n  }\n});\n\n/* ***** 响应式**** */\n\n// 折叠按钮\nconst bur"
+  },
+  {
+   "id": "s185",
+   "t": "***** 响应式****",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s186",
+   "t": "折叠按钮",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s187",
+   "t": "header nav",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "ocument.querySelector(\".burger\");\nconst nav = document.querySelector(\"⟦…⟧\");\nburgerEl.addEventListener(\"click\", () => {\n  h"
+  },
+  {
+   "id": "s188",
+   "t": "流畅滚动",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s189",
+   "t": "nav a[href*=\"#\"], .scrollToTop a[href*=\"#\"]",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "assList.toggle(\"open\");\n});\n\n// 流畅滚动\nconst scroll = new SmoothScroll('⟦…⟧', {\n  // 自动计算固定导航的高度\n  header: \"header\",\n  // 偏移8"
+  },
+  {
+   "id": "s190",
+   "t": "自动计算固定导航的高度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s191",
+   "t": "偏移80象素",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s192",
+   "t": "探索更多按钮的处理函数",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s193",
+   "t": "折叠菜单打开时，如果点击了链接，则自动关闭全屏导航",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s194",
+   "t": "scroll to reveal\nhtml.sr .load-hidden {\n  visibility: hidden;\n}",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s195",
+   "t": "html {\n  scroll-behavior: smooth;\n}",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s196",
+   "t": "图片默认宽度100%",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s197",
+   "t": "定义变量",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s198",
+   "t": "============= 头部==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s199",
+   "t": "栅格布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s200",
+   "t": "两列，一列占三分之一，一列占三分之二",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s201",
+   "t": "垂直居中",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s202",
+   "t": "用于定位导航菜单",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s203",
+   "t": "logo",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s204",
+   "t": "水平靠右对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s205",
+   "t": "导航链接",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s206",
+   "t": "搜索图标",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s207",
+   "t": "折叠菜单",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s208",
+   "t": "页面下滑时固定导航，背景设置为白色",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s209",
+   "t": "固定导航文字颜色为黑色",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s210",
+   "t": "固定导航下滑动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s211",
+   "t": "============= 轮播 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s212",
+   "t": "定位标题和图片",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s213",
+   "t": "抵消导航高度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s214",
+   "t": "放置在最下层",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s215",
+   "t": "轮播的图片和视频的大小",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s216",
+   "t": "轮播的布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s217",
+   "t": "轮播标题容器",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s218",
+   "t": "放置在遮罩上层",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s219",
+   "t": "轮播标题默认不显示，在JS中用动画移入",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s220",
+   "t": "轮播标题中的主标语",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s221",
+   "t": "轮播标题中的副标语",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s222",
+   "t": "第二页轮播标题布局方式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s223",
+   "t": "轮播遮罩层",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s224",
+   "t": "放置在幻灯片上层",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s225",
+   "t": "探索更多按钮",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s226",
+   "t": "============= 内容区域 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s227",
+   "t": "通用样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s228",
+   "t": "所有section都按grid布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s229",
+   "t": "单元格都居中对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s230",
+   "t": "区域大标题",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s231",
+   "t": "justify-self: center;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s232",
+   "t": "position: relative;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s233",
+   "t": "大标题下方红线",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s234",
+   "t": "大d标题下方简介",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s235",
+   "t": "区域背景色，因为区域有最大宽度限制，用before来设置占满浏览器宽度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s236",
+   "t": "============= 关于我们 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s237",
+   "t": "公司业务布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s238",
+   "t": "业务",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s239",
+   "t": "规划栅格，图标占两行，标题和内容各占一行",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s240",
+   "t": "每列的宽度，第一列60象素，第二列占满剩余空间",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s241",
+   "t": "三行",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s242",
+   "t": "内容",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s243",
+   "t": "============= 成功案例 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s244",
+   "t": "案例筛选按钮容器",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s245",
+   "t": "按钮选中时",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s246",
+   "t": "去掉边框",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s247",
+   "t": "保持图片长宽比",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s248",
+   "t": "这里没有写错，图片比例为25：20，也就是5：4",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s249",
+   "t": "案例图片",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s250",
+   "t": "============= 服务流程 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s251",
+   "t": "区域",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s252",
+   "t": "所有服务",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s253",
+   "t": "服务",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s254",
+   "t": "内边距",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s255",
+   "t": "服务图标",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s256",
+   "t": "服务标题",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s257",
+   "t": "服务内容",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s258",
+   "t": "align-self: st;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s259",
+   "t": "============= 团队介绍  ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s260",
+   "t": "4列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s261",
+   "t": "鼠标移过会放大并上移",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s262",
+   "t": "成员照片遮罩",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s263",
+   "t": "团队姓名",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s264",
+   "t": "团队职位",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s265",
+   "t": "社交账号",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s266",
+   "t": "社交账号图标",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s267",
+   "t": "鼠标移过加动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s268",
+   "t": "============= 数据区域 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s269",
+   "t": "背景，自动拉伸，取中间部分",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s270",
+   "t": "4列布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s271",
+   "t": "每个数据项的样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s272",
+   "t": "数据图标",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s273",
+   "t": "数据数字",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s274",
+   "t": "数字单位",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s275",
+   "t": "============= 公司动态 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s276",
+   "t": "动态栅格布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s277",
+   "t": "动态图片容器",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s278",
+   "t": "抵消activity的padding",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s279",
+   "t": "动态元数据",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s280",
+   "t": "评论",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s281",
+   "t": "动态摘要",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s282",
+   "t": "动态鼠标移上时",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s283",
+   "t": "============= 底部区域 ==================",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s284",
+   "t": "底部",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s285",
+   "t": "5列布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s286",
+   "t": "导航菜单，靠右对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s287",
+   "t": "一级菜单",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s288",
+   "t": "联系我们，靠左对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s289",
+   "t": "联系我们，文字",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s290",
+   "t": "菜单项",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s291",
+   "t": "菜单链接",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s292",
+   "t": "备案信息，版权信息",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s293",
+   "t": "占满整行，-1代表最后一个编号",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s294",
+   "t": "居中对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s295",
+   "t": "返回顶部按钮，默认不显示",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s296",
+   "t": "自适应，小于1100象素时",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s297",
+   "t": "导航设置为不可见，点击折叠按钮显示全屏导航",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s298",
+   "t": "头部平分两列布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s299",
+   "t": "折叠菜单样式，显示出来",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s300",
+   "t": "折叠按钮线条样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s301",
+   "t": "上移第一条线",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s302",
+   "t": "下移第三条线",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s303",
+   "t": "全屏导航展开时，折叠按钮设置为深色",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s304",
+   "t": "全屏导航显示时，折叠按钮第一条线样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s305",
+   "t": "全屏导航显示时，折叠按钮第二条线样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s306",
+   "t": "全屏导航显示时，折叠按钮第三条线样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s307",
+   "t": "全屏导航显示时，logo样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s308",
+   "t": "全屏导航显示时，导航菜单样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s309",
+   "t": "每行高度为内容的高度，不设置会平分全屏高度",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s310",
+   "t": "菜单项靠右对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s311",
+   "t": "下滑效果",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s312",
+   "t": "全屏导航显示时，导航菜单项样式和动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s313",
+   "t": "搜索按钮",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s314",
+   "t": "导航下滑动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s315",
+   "t": "菜单项动画",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s316",
+   "t": "缩小业务流程标题字体",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s317",
+   "t": "缩小业务流程内容字体和行距",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s318",
+   "t": "团队成员改为两列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s319",
+   "t": "公司动态改为两列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s320",
+   "t": "小于992象素时",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s321",
+   "t": "轮播标题字号缩小",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s322",
+   "t": "关于我们和业务流程设置为两列布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s323",
+   "t": "取消两行布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s324",
+   "t": "数据部分设置为两列布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s325",
+   "t": "每列最小宽度为200象素，最大为自动",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s326",
+   "t": "成功案例图片设置为3列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s327",
+   "t": "小于768象素时",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s328",
+   "t": "区域的左右内边距设置为40象素",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s329",
+   "t": "关于我们和业务流程设置为1列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s330",
+   "t": "团队成员设置为1列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s331",
+   "t": "column-gap: 6vw;\n    row-gap: 36px;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s332",
+   "t": "数据部分设置为1列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s333",
+   "t": "增加背景尺寸",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s334",
+   "t": "公司动态设置为1列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s335",
+   "t": "成功案例图片显示为两列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s336",
+   "t": "底部菜单设置为3列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s337",
+   "t": "联系我们占前两列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s338",
+   "t": "菜单文字靠右对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s339",
+   "t": "小于576象素",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s340",
+   "t": "缩小轮播标题文字，探索更多按钮文字",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s341",
+   "t": "成功案例显示为1列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s342",
+   "t": "底部菜单显示为1列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s343",
+   "t": "row-gap: 24px;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s344",
+   "t": "底部菜单左对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

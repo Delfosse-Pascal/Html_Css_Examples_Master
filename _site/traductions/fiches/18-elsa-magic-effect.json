@@ -1,0 +1,6 @@
+{
+ "titre": "Magie glacée façon Reine des neiges",
+ "famille": "effets",
+ "description": "Trois traînées de particules lumineuses tourbillonnent comme un sort de glace. La bibliothèque JavaScript Proton génère et anime les particules, dessinées sur un canvas le long de trajectoires en spirale.",
+ "conseil": "Rechargez la page pour relancer le sortilège."
+}

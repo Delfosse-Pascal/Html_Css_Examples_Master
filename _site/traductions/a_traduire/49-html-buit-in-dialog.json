@@ -1,0 +1,132 @@
+{
+ "projet": "49-html-buit-in-dialog",
+ "titre_auteur": "HTML Built-in Dialog",
+ "fichiers": [
+  "index.html",
+  "index.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "HTML Built-in Dialog Element",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "<dialog open>",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "<dialog id=\"dialog\">\n        <h1>Welcome!</h1>\n        <p>This is a simple dialog</p>\n        <form method=\"dialog\">\n          <button>Close</button>\n        </form>\n      </dialog>",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "Register",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "user input will be saved when dialog closes",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "username",
+   "k": [
+    "attribut:placeholder"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "password",
+   "k": [
+    "attribut:placeholder"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "Cancel",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "OK",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "Show Dialog",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s11",
+   "t": "dialog styles",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "titre": "Centrer un élément en 2 lignes de CSS",
+ "famille": "mise-en-page",
+ "description": "Un émoji est parfaitement centré dans la page grâce à deux lignes de CSS seulement : display: grid et place-items: center. Des repères colorés matérialisent le centre de l’écran.",
+ "conseil": "Redimensionnez la fenêtre : l’émoji reste toujours au centre."
+}

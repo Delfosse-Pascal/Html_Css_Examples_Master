@@ -1,0 +1,6 @@
+{
+ "titre": "Texte qui épouse la forme d’une image",
+ "famille": "mise-en-page",
+ "description": "Un paragraphe s’enroule autour d’une illustration en suivant son contour réel, et non un simple rectangle. C’est la propriété CSS shape-outside, associée à un flottement (float), qui dessine cette forme d’habillage.",
+ "conseil": "Redimensionnez la fenêtre pour voir le texte se réorganiser autour de l’image."
+}

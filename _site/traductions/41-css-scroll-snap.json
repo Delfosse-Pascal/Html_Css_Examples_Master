@@ -1,0 +1,23 @@
+{
+ "s1": "Styles décoratifs",
+ "s2": "CSS Scroll Snap : aimantation de proximité",
+ "s3": "Styles essentiels",
+ "s5": "La barre de défilement doit être sur le parent direct pour que scroll-snap-type fonctionne : par défaut, elle est sur body ; ici, sur main",
+ "s6": "Si la 3e section était très longue",
+ "s7": "Contenu de la page 1",
+ "s8": "Contenu de la page 2",
+ "s9": "Contenu de la page 3",
+ "s10": "Contenu de la page 4",
+ "s11": "CSS Scroll Snap : aimantation horizontale",
+ "s12": "CSS Scroll Snap : marge d’aimantation",
+ "s13": "Titre H1",
+ "s14": "CSS Scroll Snap : aimantation verticale",
+ "s15": "La barre de défilement doit être sur le parent direct,\n        pour que scroll-snap-type fonctionne ;\n        par défaut, elle est sur body ; ici, sur main",
+ "s16": "Défilement aimanté en CSS",
+ "s17": "Aimantation verticale",
+ "s18": "Aimantation horizontale",
+ "s19": "Aimantation de proximité",
+ "s20": "Marge d’aimantation",
+ "s21": "Liste ul aimantée",
+ "s22": "CSS Scroll Snap : liste ul aimantée"
+}

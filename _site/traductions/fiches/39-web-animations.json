@@ -1,0 +1,6 @@
+{
+ "titre": "L’API Web Animations",
+ "famille": "effets",
+ "description": "Un titre qui apparaît en glissant, puis un sous-titre dont les lettres se resserrent, animés directement en JavaScript avec l’API Web Animations (element.animate), sans aucune règle @keyframes en CSS.",
+ "conseil": "Cliquez n’importe où sur la page pour lancer l’animation du sous-titre."
+}

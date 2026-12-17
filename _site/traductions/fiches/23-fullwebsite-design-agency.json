@@ -1,0 +1,6 @@
+{
+ "titre": "Site vitrine d’une agence Web",
+ "famille": "sites",
+ "description": "Page d’accueil complète d’une agence Web fictive (Fenghua Technologies) : carrousel avec vidéo, projets filtrables, équipe, compteurs animés, actualités et pied de page. Elle combine grille CSS, design responsive et plusieurs bibliothèques JavaScript (Glide, Isotope, Anime.js, ScrollReveal, Smooth Scroll).",
+ "conseil": "Faites défiler la page, filtrez les projets puis réduisez la fenêtre pour voir apparaître le menu mobile."
+}

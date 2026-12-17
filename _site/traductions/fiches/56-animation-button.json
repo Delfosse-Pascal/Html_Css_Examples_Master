@@ -1,0 +1,6 @@
+{
+ "titre": "Bouton à halo multicolore",
+ "famille": "boutons",
+ "description": "Au survol, un halo aux couleurs de l’arc-en-ciel apparaît autour du bouton : c’est un pseudo-élément ::after avec un dégradé conique (conic-gradient) flouté, placé sous le bouton grâce à z-index.",
+ "conseil": "Survolez le bouton pour faire apparaître son halo multicolore."
+}

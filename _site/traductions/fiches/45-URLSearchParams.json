@@ -1,0 +1,6 @@
+{
+ "titre": "Paramètres d’URL avec URLSearchParams",
+ "famille": "api",
+ "description": "Une chaîne de paramètres d’URL est analysée avec l’API JavaScript URLSearchParams : lecture, test, conversion, modification, ajout et suppression de paramètres. Les résultats s’affichent dans la console du navigateur.",
+ "conseil": "Ouvrez la console du navigateur (touche F12) pour lire le résultat de chaque opération."
+}

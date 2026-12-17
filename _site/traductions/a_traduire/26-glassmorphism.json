@@ -1,0 +1,53 @@
+{
+ "projet": "26-glassmorphism",
+ "titre_auteur": "玻璃态特效",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CSS 玻璃特效",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "CSS Glassmporphsim",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "Hello!",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "Photo by Martin Mariani from Pexels",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

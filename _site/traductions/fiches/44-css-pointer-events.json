@@ -1,0 +1,6 @@
+{
+ "titre": "Cliquer à travers un calque en CSS",
+ "famille": "mise-en-page",
+ "description": "Une légende semi-transparente recouvre le bas d’une photo cliquable ; grâce à la propriété CSS pointer-events: none, elle laisse passer les clics vers le lien situé dessous.",
+ "conseil": "Cliquez sur la légende sombre : le clic atteint quand même le lien de l’image."
+}

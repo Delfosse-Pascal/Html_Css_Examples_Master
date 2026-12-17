@@ -1,0 +1,89 @@
+{
+ "projet": "39-web-animations",
+ "titre_auteur": "Web Animations API",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Web Animations",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "Welcome",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "JavaScript Web Animations API",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "translateY(-20px)",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "fadeAndMove = [\n        {\n          opacity: 0,\n          transform: `⟦…⟧`,\n        },\n        {\n          opacity: 1,\n    "
+  },
+  {
+   "id": "s5",
+   "t": "translateY(0px)",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "x)`,\n        },\n        {\n          opacity: 1,\n          transform: `⟦…⟧`,\n        },\n      ];\n\n      let titleTiming = {\n"
+  },
+  {
+   "id": "s6",
+   "t": "ease-in-out",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2,
+   "ctx": ";\n\n      let titleTiming = {\n        duration: 2000,\n        easing: \"⟦…⟧\",\n      };\n\n      const titleChange = title.anima"
+  },
+  {
+   "id": "s7",
+   "t": "idle, running, paused, finished",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

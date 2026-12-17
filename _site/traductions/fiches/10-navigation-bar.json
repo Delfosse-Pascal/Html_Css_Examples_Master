@@ -1,0 +1,6 @@
+{
+ "titre": "Menu avec surlignage ondulant",
+ "famille": "navigation",
+ "description": "Un bloc violet glisse sous le lien survolé et son bord supérieur ondule en permanence. Le tout en CSS pur : sélecteur de frères (~), transition et clip-path animé.",
+ "conseil": "Survolez les liens du menu l’un après l’autre."
+}

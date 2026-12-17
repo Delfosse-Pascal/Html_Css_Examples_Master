@@ -1,0 +1,6 @@
+{
+ "titre": "Interface mobile de messagerie",
+ "famille": "interfaces",
+ "description": "Maquette d’une application de discussion pour smartphone : onglets, contacts favoris et liste des derniers messages. La mise en page repose sur Flexbox, des coins très arrondis et un dégradé qui estompe le haut de la liste.",
+ "conseil": "Faites défiler horizontalement la rangée de contacts, puis la liste des messages."
+}

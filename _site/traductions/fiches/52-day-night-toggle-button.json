@@ -1,0 +1,6 @@
+{
+ "titre": "Bouton jour / nuit animé",
+ "famille": "boutons",
+ "description": "Un interrupteur illustré : le soleil sur ciel bleu et nuages se change en lune sur ciel étoilé. Tout est dessiné en HTML et CSS (dégradés, ombres, transitions) ; un clic modifie en JavaScript l’attribut data-theme qui change le thème.",
+ "conseil": "Cliquez sur le bouton pour passer du jour à la nuit, et inversement."
+}

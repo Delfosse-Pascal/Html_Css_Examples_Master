@@ -1,0 +1,6 @@
+{
+ "titre": "Animations pilotées par le défilement",
+ "famille": "effets",
+ "description": "Deux pages où l’animation suit le défilement : une image qui remonte au fil du scroll, et des images qui apparaissent en zoomant au milieu d’un long texte. Technique CSS récente : animation-timeline avec scroll() et view(), sans JavaScript.",
+ "conseil": "Ouvrez chaque démo depuis la page d’accueil, puis faites défiler lentement (navigateur récent requis)."
+}

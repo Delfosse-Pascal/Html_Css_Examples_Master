@@ -1,0 +1,6 @@
+{
+ "titre": "Portefeuille Libra : concept d’interface",
+ "famille": "interfaces",
+ "description": "Reproduction d’un concept d’application mobile pour la cryptomonnaie Libra : solde, choix de la devise, présentation et échanges avec des amis. Un exercice de mise en page en HTML et CSS (Flexbox, dégradés, icônes SVG).",
+ "conseil": "Parcourez la maquette de haut en bas pour en observer les dégradés, les ombres et les icônes."
+}

@@ -1,0 +1,2 @@
+.selected { background-color: #c8213c !important; color: #fff !important; }
+.selected::after { border-left-color: #c8213c !important; }

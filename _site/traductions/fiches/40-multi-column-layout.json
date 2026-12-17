@@ -1,0 +1,6 @@
+{
+ "titre": "Mise en page multicolonne en CSS",
+ "famille": "mise-en-page",
+ "description": "Un article réparti automatiquement en colonnes comme dans un journal, avec un filet de séparation et un intertitre qui s’étend sur toutes les colonnes, grâce aux propriétés CSS columns, column-rule et column-span.",
+ "conseil": "Redimensionnez la fenêtre pour voir le nombre de colonnes s’adapter à la largeur."
+}

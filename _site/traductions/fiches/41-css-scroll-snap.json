@@ -1,0 +1,6 @@
+{
+ "titre": "Défilement aimanté (CSS Scroll Snap)",
+ "famille": "navigation",
+ "description": "Cinq petites pages montrent comment les propriétés scroll-snap-type et scroll-snap-align font « s’aimanter » le défilement sur chaque section : à la verticale, à l’horizontale, en mode proximité, avec une marge ou dans une liste.",
+ "conseil": "Choisissez un exemple dans le menu, puis faites défiler à la molette, au clavier ou au doigt."
+}

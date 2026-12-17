@@ -1,0 +1,394 @@
+{
+ "projet": "11-canvas-bar-chart",
+ "titre_auteur": "原生Canvas实现柱状图",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Canvs 实现柱状图",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "月份",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "一月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "t type=\"text/javascript\">\n      // 月份\n      const months = [\n        \"⟦…⟧\",\n        \"二月\",\n        \"三月\",\n        \"四月\",\n     "
+  },
+  {
+   "id": "s4",
+   "t": "二月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "avascript\">\n      // 月份\n      const months = [\n        \"一月\",\n        \"⟦…⟧\",\n        \"三月\",\n        \"四月\",\n        \"五月\",\n     "
+  },
+  {
+   "id": "s5",
+   "t": "三月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "    // 月份\n      const months = [\n        \"一月\",\n        \"二月\",\n        \"⟦…⟧\",\n        \"四月\",\n        \"五月\",\n        \"六月\",\n     "
+  },
+  {
+   "id": "s6",
+   "t": "四月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "  const months = [\n        \"一月\",\n        \"二月\",\n        \"三月\",\n        \"⟦…⟧\",\n        \"五月\",\n        \"六月\",\n        \"七月\",\n     "
+  },
+  {
+   "id": "s7",
+   "t": "五月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": " = [\n        \"一月\",\n        \"二月\",\n        \"三月\",\n        \"四月\",\n        \"⟦…⟧\",\n        \"六月\",\n        \"七月\",\n        \"八月\",\n     "
+  },
+  {
+   "id": "s8",
+   "t": "六月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "一月\",\n        \"二月\",\n        \"三月\",\n        \"四月\",\n        \"五月\",\n        \"⟦…⟧\",\n        \"七月\",\n        \"八月\",\n        \"九月\"\n      "
+  },
+  {
+   "id": "s9",
+   "t": "七月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "二月\",\n        \"三月\",\n        \"四月\",\n        \"五月\",\n        \"六月\",\n        \"⟦…⟧\",\n        \"八月\",\n        \"九月\"\n      ];\n\n      // f"
+  },
+  {
+   "id": "s10",
+   "t": "八月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "三月\",\n        \"四月\",\n        \"五月\",\n        \"六月\",\n        \"七月\",\n        \"⟦…⟧\",\n        \"九月\"\n      ];\n\n      // function init()"
+  },
+  {
+   "id": "s11",
+   "t": "九月",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "四月\",\n        \"五月\",\n        \"六月\",\n        \"七月\",\n        \"八月\",\n        \"⟦…⟧\"\n      ];\n\n      // function init() {\n      //   "
+  },
+  {
+   "id": "s12",
+   "t": "function init() {",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "window.requestAnimationFrame(draw);",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "bar-chart",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "      function draw() {\n        var canvas = document.getElementById(\"⟦…⟧\");\n        var ctx = canvas.getContext(\"2d\");\n\n  "
+  },
+  {
+   "id": "s15",
+   "t": "获取canvas宽和高",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "计算 9 个柱子的位置",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "canvas 内边距",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "柱子宽度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "柱子最大高度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "柱子最小高度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "柱子间距",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "柱子圆角",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s23",
+   "t": "y坐标起始于canvas中间",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s24",
+   "t": "柱子上半部分高度，随机产生[minHeight, maxHeight]区间的数字",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "柱子下半部分高度，随机产生[minHeight, maxHeight]区间的数字",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s26",
+   "t": "计算每个柱子起始x坐标的位置",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "画柱图",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s28",
+   "t": "画月份文字",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "设置字体粗细，大小，字体名",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s30",
+   "t": "300 12px sans-serif",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "xtAlign = \"center\";\n\n          // 设置字体粗细，大小，字体名\n          ctx.font = \"⟦…⟧\";\n          // 在柱体中间位置开始画文字\n          ctx.fillTex"
+  },
+  {
+   "id": "s31",
+   "t": "在柱体中间位置开始画文字",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s32",
+   "t": "画柱子",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s33",
+   "t": "上半部分，四条边，两个圆角",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s34",
+   "t": "下半部分，四条边，两个圆角",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

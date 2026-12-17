@@ -1,0 +1,331 @@
+{
+ "projet": "06-libra-ui-concept",
+ "titre_auteur": "Libra概念UI设计实现",
+ "fichiers": [
+  "index.html",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Static Template",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "头部",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s3",
+   "t": "导航",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "Kyle Ortega",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "余额",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "Total Balance",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "Add Money",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "币种",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "BTC",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "XRP",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s11",
+   "t": "LiB",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s12",
+   "t": "LTC",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "XPM",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "简介",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "About libra",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "Facebook has finally revealed the details of its cryptocurrency,\n            Libra, which will let you buy things or send money to people with\n            nearly zero fees…",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "交易",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "Transactions with friends",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "friend-image",
+   "k": [
+    "attribut:alt"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s20",
+   "t": "Jordan Woods",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "24 transactions",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "Lizzie West",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s23",
+   "t": "22 transactions",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s24",
+   "t": ".head-background::before {\n  overflow: hidden;\n  content: \"\";\n  position: absolute;\n  display: block;\n  width: 540px;\n  height: 215px;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "opacity: 0.7;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s26",
+   "t": "left: calc(-540px / 2);\n  top: calc(-215px / 2);\n  transform: scaleY(-1) rotate(44deg);\n  background-image: linear-gradient(\n    -68deg,\n    #3b37de 0%,\n    rgba(110, 108, 209, 0) 95%\n  );",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "z-index: 150;\n}",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s28",
+   "t": "* 简介 *",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "* 交易 *",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

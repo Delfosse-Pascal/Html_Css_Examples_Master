@@ -1,0 +1,11 @@
+{
+ "s2": "Récupère la réponse",
+ "s3": "Récupère le résultat en JSON",
+ "s4": "Affiche le résultat dans la console",
+ "s5": "Récupère l’élément racine",
+ "s6": "Crée la liste ul",
+ "s7": "Pour chaque article, crée un li contenant un lien a, puis ajoute le tout à la ul",
+ "s8": "Ajoute la ul dans l’élément root",
+ "s9": "Appelle la fonction",
+ "s10": "Le texte qui dépasse est remplacé par des points de suspension"
+}

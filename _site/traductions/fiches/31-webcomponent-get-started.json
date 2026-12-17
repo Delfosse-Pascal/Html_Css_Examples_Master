@@ -1,0 +1,6 @@
+{
+ "titre": "Premiers pas avec les Web Components",
+ "famille": "api",
+ "description": "Une liste d’articles de blog construite avec deux balises HTML personnalisées, post-list et blog-post : l’API Web Components (Custom Elements, Shadow DOM, template et slot) encapsule leur style et leur comportement. Les articles, en faux latin, sont chargés depuis un service de test en ligne.",
+ "conseil": "Cliquez sur « Lire la suite » sous un article pour afficher ou masquer son texte complet."
+}

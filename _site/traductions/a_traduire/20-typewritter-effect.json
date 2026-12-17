@@ -1,0 +1,364 @@
+{
+ "projet": "20-typewritter-effect",
+ "titre_auteur": "打字机效果",
+ "fichiers": [
+  "index.html",
+  "index.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "引用有字库站酷高端黑字体",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "定位文本到浏览器中央",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "文字容器，统一由h1控制",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "使用span显示文字, data-text为Json格式的数组",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "[\"我是峰华\", \"我是前端工程师\", \"我热爱前端开发\"]",
+   "k": [
+    "attribut:data-text"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "闪烁的光标",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "获取显示文字的span元素",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "获取并解析要展示的文本数组",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "data-text",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1,
+   "ctx": "ext\");\n// 获取并解析要展示的文本数组\nconst texts = JSON.parse(textEl.getAttribute(\"⟦…⟧\"));\n\n// 当前显示文本数组中的第几个\nlet index = 0;\n// 当前显示第几个字\n"
+  },
+  {
+   "id": "s11",
+   "t": "当前显示文本数组中的第几个",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s12",
+   "t": "当前显示第几个字",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "每个字显示间隔默认是500毫秒",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "记录动画执行开始时间",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "是否为删除动画",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "动画回调函数",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "初始化开始时间",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "获取时间间隔",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "每隔一定的时间，打印出一个新的字符",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "获取完整的字符",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "如果是打字效果",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "给展示文字的span新增一个字符，使用innerHTML来替换，charIndex自增1，然后返回新的字符串子串",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s23",
+   "t": "每个字符打印出来的速度不一样，模仿人工打字的速度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s24",
+   "t": "如果是删除效果，则把文字一个一个减掉",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "把star更新为当前时间，进行下一个周期",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s26",
+   "t": "如果文字已经全部打印完毕",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "下次开始删除文字",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s28",
+   "t": "删除文字的间隔为200毫秒",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "额外等待1.2秒后再删除",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s30",
+   "t": "如果文字删除完毕",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s31",
+   "t": "额外增加200毫秒延迟",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s32",
+   "t": "把index移动到下一个文本，并且在文本数组元素个数中循环",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  }
+ ]
+}

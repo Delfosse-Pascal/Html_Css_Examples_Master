@@ -1,0 +1,12 @@
+{
+ "s2": "q=test&order=asc&filters=[\"front-end\",\"back-end\"]",
+ "s3": "Créer une instance",
+ "s4": "Parcourir les paramètres",
+ "s5": "Lire un paramètre",
+ "s6": "Vérifier si un paramètre existe",
+ "s7": "Convertir en chaîne",
+ "s8": "Convertir en tableau",
+ "s9": "Modifier un paramètre",
+ "s10": "Ajouter un paramètre",
+ "s11": "Supprimer un paramètre"
+}

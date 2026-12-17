@@ -1,0 +1,6 @@
+{
+ "titre": "Formulaire de connexion effet verre",
+ "famille": "interfaces",
+ "description": "Un formulaire de connexion translucide, façon verre dépoli (glassmorphism), flotte au-dessus de bulles qui montent. La propriété CSS backdrop-filter floute l’arrière-plan et des animations CSS font défiler les bulles.",
+ "conseil": "Survolez le bouton et regardez les bulles passer derrière le verre."
+}

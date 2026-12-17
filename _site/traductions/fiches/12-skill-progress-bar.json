@@ -1,0 +1,6 @@
+{
+ "titre": "Barres de compétences animées",
+ "famille": "boutons",
+ "description": "Cinq barres de progression se remplissent au chargement pour montrer un niveau de compétence (JavaScript, React, HTML5…). Tout est fait en CSS : des pseudo-éléments ::before et ::after, un dégradé et une animation de largeur.",
+ "conseil": "Rechargez la page pour revoir les barres se remplir."
+}

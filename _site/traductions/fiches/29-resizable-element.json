@@ -1,0 +1,6 @@
+{
+ "titre": "Élément redimensionnable en CSS",
+ "famille": "mise-en-page",
+ "description": "Un bandeau en dégradé et une illustration SVG se redimensionnent à la souris, comme une fenêtre. Il suffit de la propriété CSS resize associée à overflow: auto, sans aucun JavaScript.",
+ "conseil": "Tirez la poignée en bas à droite de chaque bloc pour l’agrandir ou le réduire."
+}

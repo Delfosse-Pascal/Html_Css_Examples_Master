@@ -1,0 +1,396 @@
+{
+ "projet": "35-collision-physics",
+ "titre_auteur": "JS 碰撞物理引擎",
+ "fichiers": [
+  "index.html",
+  "index.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "因为重力加速度的单位是 m/s/s，而画布以像素为单位，所以重力加速度应保持一定的比例，",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "这里简单的使用了 100 倍的重力加速度。",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "*\n * 向量操作工具类",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "*\n   * 向量加法\n   * @param {Vector} v\n   * @returns",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "*\n   * 向量减法\n   * @param {Vector} v\n   * @returns",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "*\n   * 向量与标量乘法\n   * @param {Vector} s\n   * @returns",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "*\n   * 向量与向量点乘（投影）\n   * @param {Vector} v\n   * @returns",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "*\n   * 向量标准化（除去长度）\n   * @returns 标准化后的向量",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "绘制小球",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s11",
+   "t": "*\n   * 检查是否与其它小球碰撞\n   * @param {Circle} other",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s12",
+   "t": "*\n   * 如果距离小于两球半径之和，则发生了碰撞\n   * @param {Circle} other\n   * @returns",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "*\n   * 改变碰撞后的速度和方向。当两球碰撞时，其实只有连心线方向上的速度发生了变化\n   * 切线方向上的不变，这样 2 维碰撞实际上就转换成了 1 维碰撞问题。\n   * @param {Circle} other",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "创建两小球的速度向量",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "获取连心线方向上的向量",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "标准化连心线方向上的向量，并根据它获取切线方向上的向量",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "获取速度向量在连心线和切线方向上的投影",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "切线方向速度不变",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s19",
+   "t": "恢复系数，取最小值",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "碰撞后，1 球连心线方向上的速度标量，如果质量相同，则与 2 球速度互换。",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "let v1nAfter =",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "(v1n * (this.mass - other.mass) + 2 * other.mass * v2n) / (this.mass + other.mass);",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s23",
+   "t": "碰撞后，2 球连心线方向上的速度标量，如果质量相同，则与 2 球速度互换。",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s24",
+   "t": "let v2nAfter =",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "(v2n * (other.mass - this.mass) + 2 * this.mass * v1n) / (this.mass + other.mass);",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s26",
+   "t": "1 球速度小于 2 球速度，两球自行离开",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "获取两球在连心线和切线方向上的速度向量",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s28",
+   "t": "计算碰撞后的速度向量",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "*\n   * 更新画布\n   * @param {number} seconds",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s30",
+   "t": "重力加速度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s31",
+   "t": "初始化画布",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s32",
+   "t": "重置碰撞状态",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s33",
+   "t": "*\n   * 检测墙壁碰撞",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s34",
+   "t": "左右墙壁碰撞",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s35",
+   "t": "上下墙壁碰撞",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  }
+ ]
+}

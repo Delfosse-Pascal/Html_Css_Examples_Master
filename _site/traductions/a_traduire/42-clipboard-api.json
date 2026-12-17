@@ -1,0 +1,66 @@
+{
+ "projet": "42-clipboard-api",
+ "titre_auteur": "剪贴板 API 操作",
+ "fichiers": [
+  "base.css",
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Clipboard API",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "let a = 1;",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "复制",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "粘贴",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "复制成功！",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "\n          .writeText(codeEle.innerText)\n          .then(() => alert(\"⟦…⟧\"));\n      });\n\n      pasteBtn.addEventListener(\"c"
+  }
+ ]
+}

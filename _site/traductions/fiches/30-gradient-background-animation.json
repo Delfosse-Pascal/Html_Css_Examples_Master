@@ -1,0 +1,6 @@
+{
+ "titre": "Fond en dégradé animé",
+ "famille": "effets",
+ "description": "Un dégradé de quatre couleurs pastel glisse lentement en diagonale sur toute la page. Une astuce CSS : un fond deux fois plus grand que l’écran dont on anime la position (background-position).",
+ "conseil": "Patientez quelques secondes et regardez les couleurs se fondre les unes dans les autres."
+}

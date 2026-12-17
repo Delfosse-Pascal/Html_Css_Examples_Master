@@ -1,0 +1,6 @@
+{
+ "titre": "Masque posé par reconnaissance faciale",
+ "famille": "3d-canvas",
+ "description": "La bibliothèque face-api.js repère le visage d’une photo et ses 68 points caractéristiques (yeux, nez, bouche, menton), puis JavaScript place et dimensionne automatiquement un masque chirurgical en SVG sur le bas du visage.",
+ "conseil": "Patientez pendant le chargement des modèles : le masque se pose tout seul sur le visage."
+}

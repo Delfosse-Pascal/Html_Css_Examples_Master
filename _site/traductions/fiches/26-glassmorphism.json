@@ -1,0 +1,6 @@
+{
+ "titre": "Effet verre dépoli (glassmorphism)",
+ "famille": "interfaces",
+ "description": "Un panneau translucide floute la photo et le titre placés derrière lui, comme une vitre dépolie. L’effet repose sur la propriété CSS backdrop-filter associée à un fond semi-transparent.",
+ "conseil": "Comparez le titre en arrière-plan, net autour du panneau et flouté à travers lui."
+}

@@ -1,0 +1,6 @@
+{
+ "titre": "Glisser-déposer natif",
+ "famille": "api",
+ "description": "Un carré bleu peut être glissé dans une zone de dépôt, qui accepte aussi les images venant de l’ordinateur. Démonstration de l’API HTML Drag and Drop (événements dragstart, dragover, drop), sans bibliothèque.",
+ "conseil": "Glissez le carré bleu dans le cadre pointillé, ou déposez-y une image depuis votre ordinateur."
+}

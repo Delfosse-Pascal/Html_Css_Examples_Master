@@ -1,0 +1,19 @@
+{
+ "s3": "Photo de la personne, de face et bien droite",
+ "s4": "Image SVG du masque",
+ "s5": "Détection en cours…",
+ "s6": "Bibliothèque de reconnaissance faciale",
+ "s7": "Récupère l’élément de chargement",
+ "s8": "Charge les modèles",
+ "s9": "Modèle de détection de visage",
+ "s10": "Modèle des points caractéristiques du visage",
+ "s11": "Modèle de reconnaissance faciale",
+ "s13": "Récupère l’élément image",
+ "s14": "Lance la reconnaissance : détecte d’abord le visage, en ne gardant que le plus probable",
+ "s15": "Puis repère les yeux, la bouche et le nez avec le modèle à 68 points",
+ "s16": "Enfin, calcule le descripteur du visage",
+ "s23": "Récupère l’élément du masque",
+ "s24": "Récupère le visage détecté",
+ "s25": "Près de l’oreille gauche",
+ "s26": "Calcule la distance entre le haut du nez et le menton"
+}

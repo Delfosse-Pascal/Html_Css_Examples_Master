@@ -1,0 +1,6 @@
+{
+ "titre": "Mise en page irrégulière avec CSS Grid",
+ "famille": "mise-en-page",
+ "description": "Une page de magazine de voyage où titre, textes et photos se chevauchent librement, placés précisément sur une grille CSS (grid-template-columns, grid-column, grid-row).",
+ "conseil": "Redimensionnez la fenêtre pour voir la grille s’adapter à la largeur."
+}

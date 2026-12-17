@@ -1,0 +1,6 @@
+{
+ "titre": "Boîte de dialogue HTML native",
+ "famille": "interfaces",
+ "description": "L’élément HTML <dialog> affiche une fenêtre modale d’inscription sans aucune bibliothèque : la méthode showModal() l’ouvre et assombrit l’arrière-plan, et un formulaire en method=dialog la referme.",
+ "conseil": "Cliquez sur le bouton pour ouvrir la fenêtre, puis sur Annuler ou OK pour la fermer."
+}

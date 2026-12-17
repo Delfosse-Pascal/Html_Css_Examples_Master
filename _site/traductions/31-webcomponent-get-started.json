@@ -1,0 +1,12 @@
+{
+ "s1": "<style>\n    div {\n      display: grid;\n      height: 100%;\n    }\n\n    h1 {\n      font-size: 36px;\n    }\n    button {\n      padding: 12px 48px;\n      border: none;\n      margin-top: 24px;\n      border-radius: 4px;\n\n      background: linear-gradient(\n        90deg,\n        hsl(220deg, 100%, 60%) 15%,\n        hsl(160deg, 100%, 60%) 160%\n      );\n      box-shadow: 0px 0px 24px hsl(0deg, 0%, 0%, 0.1);\n      color: white;\n\n      align-self: end;\n      justify-self: start;\n\n      cursor: pointer;\n      outline: none;\n    }\n  </style>\n  <div>\n    <h1></h1>\n    <slot name=\"content\"></slot>\n    <button>Lire la suite</button>\n  </div>",
+ "s2": "Si l’attribut title est transmis depuis le JS, on ne peut pas le lire directement dans le constructeur, car il n’est peut-être pas encore ajouté au composant à l’initialisation ; il faut surveiller ses changements",
+ "s3": "avec la méthode de cycle de vie attributeChangedCallback",
+ "s5": "*\n   * Clic sur le bouton : affiche ou masque le texte complet.",
+ "s6": "Réduire",
+ "s7": "Lire la suite",
+ "s8": "*\n   * Quand le slot est remplacé par l’élément article réel, on mémorise l’instance de l’élément article\n   * et le texte complet, puis on remplace le texte d’origine par un extrait.",
+ "s11": "Titre de l’article de blog",
+ "s12": "Contenu de l’article de blog",
+ "s15": "type doit valoir module, sinon les noms de variables entrent en conflit"
+}

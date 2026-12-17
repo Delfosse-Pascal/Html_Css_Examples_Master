@@ -1,0 +1,6 @@
+{
+ "titre": "Tableau d’activité stylisé",
+ "famille": "interfaces",
+ "description": "Un tableau HTML de suivi des clients présenté comme dans un tableau de bord moderne : avatars, pastilles de statut colorées, montants alignés. Tout le style est en CSS (bordures discrètes, arrondis, couleurs d’état).",
+ "conseil": "Comparez les pastilles de couleur qui distinguent le statut de chaque client."
+}

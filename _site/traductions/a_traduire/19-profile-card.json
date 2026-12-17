@@ -1,0 +1,825 @@
+{
+ "projet": "19-profile-card",
+ "titre_auteur": "个人资料卡页面",
+ "fichiers": [
+  "index.html",
+  "index.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "font-awesome",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "个人卡片容器，居中卡片",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "个人卡片",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "卡片内容，导航，个人简介和工作经历",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "导航",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "data-rel，在js里获取当前要展示哪个section，是个人简介还是工作经历",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "个人简介",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "工作经历",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "当前选中菜单的指示条",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s11",
+   "t": "关于我部分",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s12",
+   "t": "名字和身份信息",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "峰华",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "前端工程师/B站UP主",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "关注按钮",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s16",
+   "t": "关注",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "个人简介的内容",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "我是峰华，我是一名前端工程师，毕业于美国斯蒂文斯理工学院，计算机科学硕士。曾在XX公司负责产品前端开发。擅长使用\n                React, Styled-components 开发可复用的视图组件。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "社交图标",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "工作经历部分",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "工作经历容器",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "每条工作经历",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s23",
+   "t": "职位",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s24",
+   "t": "前端工程师",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s25",
+   "t": "分隔线",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s26",
+   "t": "公司信息",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s27",
+   "t": "工作时间",
+   "k": [
+    "html-commentaire",
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html",
+    "style.css"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s28",
+   "t": "公司名称",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s29",
+   "t": "北京某某互联网金融公司",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s30",
+   "t": "软件工程师",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s31",
+   "t": "北京某美国信息技术公司",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s32",
+   "t": "北京某大软件有限公司",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s33",
+   "t": "头像",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s34",
+   "t": "我",
+   "k": [
+    "attribut:alt"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s35",
+   "t": "JS文件",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s36",
+   "t": "获取导航菜单项",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s37",
+   "t": "获取指示条实例，用来做动画",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s38",
+   "t": "点击菜单项时的事件处理函数",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s39",
+   "t": "取消所有active状态和style样式，为了重新触发动画",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s40",
+   "t": "设置指示条为菜单项的宽度",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s41",
+   "t": "设置指示条位置为菜单项的起始位置",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s42",
+   "t": "改变section，旧的active的section移除active状态，并且淡出",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s43",
+   "t": "active-section",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 2,
+   "ctx": ".querySelector(\".active-section\");\n  currentSection.classList.remove(\"⟦…⟧\");\n\n  // 获取点击的菜单项对应的分区实例，如个人简介或工作经历\n  const newCu"
+  },
+  {
+   "id": "s44",
+   "t": "获取点击的菜单项对应的分区实例，如个人简介或工作经历",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s45",
+   "t": "每个菜单项点击时调用事件处理函数",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s46",
+   "t": "首次页面展示时，工作简介菜单是active的，先触发一次点击处理",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s47",
+   "t": "主蓝色，按钮，社交图标",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s48",
+   "t": "主蓝色，深，导航",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s49",
+   "t": "栅格布局，居中卡片",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s50",
+   "t": "12格栅格",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s51",
+   "t": "每个列之间的空隙是12px",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s52",
+   "t": "卡片总宽度为627px",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s53",
+   "t": "卡片总高度为374px",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s54",
+   "t": "图片占5列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s55",
+   "t": "隐藏图片超出区域",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s56",
+   "t": "垂直为靠上对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s57",
+   "t": "水平为靠右对齐",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s58",
+   "t": "图片放大，然后只显示一部分",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s59",
+   "t": "左边内容占7列",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s60",
+   "t": "堆叠个人简介和工作经历部分",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s61",
+   "t": "默认都不显示",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s62",
+   "t": "淡出淡入效果",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s63",
+   "t": "显示active-section",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s64",
+   "t": "名字、身份与关注按钮左右布局，各占一列，子栅格不受父栅格影响，是个全新的栅格布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s65",
+   "t": "名字",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s66",
+   "t": "身份",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s67",
+   "t": "关注按钮的加号",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s68",
+   "t": "社交按钮部分",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s69",
+   "t": "工作经历，一共3条工作经历，所以创建了3行栅格布局",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s70",
+   "t": "每个工作经历为三列栅格布局，分别为职位，分隔线、公司名和工作时间部分",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s71",
+   "t": "列之间的比例",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s72",
+   "t": "width: 1px;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s73",
+   "t": "公司",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

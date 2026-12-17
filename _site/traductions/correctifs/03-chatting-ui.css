@@ -1,0 +1,7 @@
+.menu li { color: rgba(255,255,255,.88) !important; }
+.menu .active { color: #fff !important; }
+.profile .profile-name, .message .info .name { color: #565d66 !important; }
+.message .time { color: #5b606c !important; }
+.message .new-message-icon { background: #c62f2f !important; color: #fff !important; }
+/* le fondu décoratif .mask (64 px) recouvrait le 1er message : la liste commence sous le fondu, qui reste pour le défilement */
+.messages { padding-top: 56px !important; }

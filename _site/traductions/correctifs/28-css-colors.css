@@ -1,0 +1,2 @@
+/* barres claires : texte noir (blanc illisible dessus) */
+.green .bar:nth-child(-n+3), .blue .bar:nth-child(-n+2), .purple .bar:nth-child(5) { color: #000 !important; }

@@ -1,0 +1,98 @@
+{
+ "projet": "34-drag-drop-api",
+ "titre_auteur": "原生拖拽与拖放操作",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "请拖放到此区域",
+   "k": [
+    "css-contenu"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "原生拖拽",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "text/plain",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2,
+   "ctx": "\n\n      function handleDragStart(e) {\n        e.dataTransfer.setData(\"⟦…⟧\", e.target.id);\n        // 有 copy、move、和 auto 三种，"
+  },
+  {
+   "id": "s4",
+   "t": "有 copy、move、和 auto 三种，分别是把鼠标指针",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "显示为复制样式（带+号）、移动样式，或自动设置样式",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "e.dataTransfer.dropEffect = \"move\";",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s7",
+   "t": "如果是文件",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "如果是元素",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

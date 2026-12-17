@@ -1,0 +1,6 @@
+{
+ "titre": "Parallaxe 3D en CSS",
+ "famille": "3d-canvas",
+ "description": "Un poème classique chinois défile devant des plans colorés placés à différentes profondeurs. La propriété CSS perspective, appliquée au conteneur qui défile, et des translations en Z créent un effet de parallaxe sans JavaScript.",
+ "conseil": "Faites défiler le texte et observez les rectangles colorés glisser moins vite que lui."
+}

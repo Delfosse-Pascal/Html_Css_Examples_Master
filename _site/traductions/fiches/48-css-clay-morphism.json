@@ -1,0 +1,6 @@
+{
+ "titre": "Effet argile (claymorphism) en CSS",
+ "famille": "interfaces",
+ "description": "Une carte et un bouton aux formes gonflées, comme modelés dans de l’argile. Le relief vient uniquement de plusieurs ombres CSS superposées (box-shadow externes et internes) et de grands arrondis.",
+ "conseil": "Observez de près les ombres intérieures qui donnent du volume à la carte et au bouton."
+}

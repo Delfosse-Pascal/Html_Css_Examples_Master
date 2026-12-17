@@ -1,0 +1,6 @@
+{
+ "titre": "Barre de défilement personnalisée",
+ "famille": "navigation",
+ "description": "Une barre de défilement très fine aux couleurs de l’arc-en-ciel, stylée en CSS avec les pseudo-éléments ::-webkit-scrollbar (Chrome, Edge, Safari).",
+ "conseil": "Faites défiler la page et regardez la barre de défilement à droite de la fenêtre."
+}

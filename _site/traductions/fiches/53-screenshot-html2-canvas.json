@@ -1,0 +1,6 @@
+{
+ "titre": "Capture d’écran d’un élément HTML",
+ "famille": "3d-canvas",
+ "description": "Un clic transforme une carte (titre, texte, photo) en image : la bibliothèque html2canvas redessine l’élément dans un canvas, l’ajoute à la page puis le télécharge au format PNG.",
+ "conseil": "Cliquez sur « Capturer » pour générer l’image et la télécharger."
+}

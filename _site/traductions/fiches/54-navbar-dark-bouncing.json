@@ -1,0 +1,6 @@
+{
+ "titre": "Navigation sombre à icônes rebondissantes",
+ "famille": "navigation",
+ "description": "Une barre de navigation sombre façon application mobile : l’icône choisie passe au vert et rebondit grâce à une animation CSS @keyframes, tandis qu’un trait lumineux glisse sous elle (transform: translateX piloté en JavaScript).",
+ "conseil": "Cliquez sur les différents liens pour voir l’icône sauter et le trait se déplacer."
+}

@@ -1,0 +1,6 @@
+{
+ "titre": "Copier-coller avec l’API Clipboard",
+ "famille": "api",
+ "description": "Un bouton copie une ligne de code dans le presse-papiers, un autre colle son contenu dans une zone de texte. La démo utilise l’API Clipboard du navigateur (navigator.clipboard.writeText et readText).",
+ "conseil": "Cliquez sur « Copier », puis sur « Coller », en autorisant l’accès au presse-papiers si le navigateur le demande."
+}

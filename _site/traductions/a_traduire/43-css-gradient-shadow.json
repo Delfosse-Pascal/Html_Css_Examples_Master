@@ -1,0 +1,20 @@
+{
+ "projet": "43-css-gradient-shadow",
+ "titre_auteur": "CSS 渐变阴影",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CSS 渐变阴影",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "titre": "Tableau des kana japonais",
+ "famille": "interfaces",
+ "description": "Le tableau des cinquante sons du japonais (gojūon) dessiné à la craie : chaque case est une carte qui se retourne en 3D pour passer du hiragana au katakana, grâce aux transformations CSS (rotateY, backface-visibility) et à un filtre SVG.",
+ "conseil": "Survolez une case pour la retourner et découvrir le katakana correspondant."
+}

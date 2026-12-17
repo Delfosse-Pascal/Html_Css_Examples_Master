@@ -1,0 +1,54 @@
+{
+ "projet": "50-css-grid-irregular-layout",
+ "titre_auteur": "CSS Irregular Layout",
+ "fichiers": [
+  "index.html",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CSS Irregular Layout",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "Give yourself a chance to see the world",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "Lorem ipsum dolor sit amet consectetur. Eget amet lacus egestas amet\n          porta sagittis pulvinar magna pretium. Lorem mauris vitae pellentesque\n          platea velit volutpat magna sem. Elit eu sit facilisi nullam neque\n          tincidunt sed volutpat metus. Amet sed at sed ante senectus sit\n          bibendum tincidunt eu.",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 2
+  },
+  {
+   "id": "s4",
+   "t": "travel",
+   "k": [
+    "attribut:alt"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 3
+  }
+ ]
+}

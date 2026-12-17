@@ -1,0 +1,6 @@
+{
+ "titre": "Diagramme en barres avec Canvas",
+ "famille": "3d-canvas",
+ "description": "Neuf barres bicolores aux hauteurs aléatoires, avec le nom des mois en dessous. Tout est dessiné en JavaScript grâce à l’API Canvas 2D (tracés, coins arrondis avec arcTo, texte avec fillText).",
+ "conseil": "Rechargez la page pour obtenir de nouvelles hauteurs de barres."
+}

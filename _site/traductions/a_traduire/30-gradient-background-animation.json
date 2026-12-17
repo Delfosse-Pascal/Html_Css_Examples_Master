@@ -1,0 +1,20 @@
+{
+ "projet": "30-gradient-background-animation",
+ "titre_auteur": "渐变背景过渡动画",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

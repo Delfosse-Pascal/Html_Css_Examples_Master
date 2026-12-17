@@ -1,0 +1,6 @@
+{
+ "titre": "Rapport largeur/hauteur en CSS",
+ "famille": "mise-en-page",
+ "description": "Une image placée dans un cadre redimensionnable conserve ses proportions ; la démo sert à expérimenter la propriété CSS aspect-ratio, qui impose un rapport largeur/hauteur à un élément.",
+ "conseil": "Faites glisser le coin inférieur droit du cadre vert pour le redimensionner et observez l’image."
+}

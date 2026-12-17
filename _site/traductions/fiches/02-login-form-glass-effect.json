@@ -1,0 +1,6 @@
+{
+ "titre": "Formulaire de connexion effet verre",
+ "famille": "interfaces",
+ "description": "Un formulaire de connexion translucide posé sur une photo, façon verre dépoli. L’effet repose sur un pseudo-élément CSS qui reprend l’image de fond et la floute (filter: blur), avec un reflet lumineux qui balaie le bouton.",
+ "conseil": "Survolez le bouton « Se connecter » pour voir le reflet lumineux le traverser."
+}

@@ -1,0 +1,6 @@
+{
+ "titre": "Mur de photos en cube 3D",
+ "famille": "3d-canvas",
+ "description": "Six photos forment les faces d’un cube qui pivote tout seul pour les montrer l’une après l’autre. La 3D est obtenue uniquement en CSS, avec transform-style: preserve-3d, des rotations rotateX/rotateY et une animation @keyframes.",
+ "conseil": "Observez le cube tourner pour découvrir ses six faces (les photos sont chargées depuis Internet)."
+}

@@ -1,0 +1,5 @@
+{
+ "s1": "Bouton lumineux multicolore",
+ "s2": "z-index crée un nouveau contexte d’empilement (stacking context), ce qui permet de le placer sous le bouton.\n        En effet, ::before et ::after créent de nouveaux éléments à l’intérieur même de l’élément d’origine.\n        Pour que l’arrière-plan du pseudo-élément passe par-dessus son parent, il faut donner au bouton z-index: 1",
+ "s4": "Bouton"
+}

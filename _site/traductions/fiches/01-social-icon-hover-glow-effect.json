@@ -1,0 +1,6 @@
+{
+ "titre": "Icônes sociales lumineuses au survol",
+ "famille": "boutons",
+ "description": "Cinq icônes rondes de réseaux sociaux (Bilibili, WeChat, Weibo, GitHub, LinkedIn) s’entourent d’un halo bleu lumineux quand on les survole. L’effet est entièrement en CSS : un pseudo-élément ::before qui grossit, des ombres box-shadow et text-shadow, et des transitions.",
+ "conseil": "Passez la souris sur chaque icône pour voir son halo s’allumer."
+}

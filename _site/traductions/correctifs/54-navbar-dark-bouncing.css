@@ -1,0 +1,3 @@
+.navbar a.active { color: #4cd964 !important; }
+.navbar a.active .icon { fill: #4cd964 !important; }
+.highlight { background-color: #4cd964 !important; }

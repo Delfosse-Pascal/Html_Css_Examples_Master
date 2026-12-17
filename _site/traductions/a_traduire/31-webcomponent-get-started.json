@@ -1,0 +1,183 @@
+{
+ "projet": "31-webcomponent-get-started",
+ "titre_auteur": "Web Components 入门实战",
+ "fichiers": [
+  "BlogPost.js",
+  "PostList.js",
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "<style>\n    div {\n      display: grid;\n      height: 100%;\n    }\n\n    h1 {\n      font-size: 36px;\n    }\n    button {\n      padding: 12px 48px;\n      border: none;\n      margin-top: 24px;\n      border-radius: 4px;\n\n      background: linear-gradient(\n        90deg,\n        hsl(220deg, 100%, 60%) 15%,\n        hsl(160deg, 100%, 60%) 160%\n      );\n      box-shadow: 0px 0px 24px hsl(0deg, 0%, 0%, 0.1);\n      color: white;\n\n      align-self: end;\n      justify-self: start;\n\n      cursor: pointer;\n      outline: none;\n    }\n  </style>\n  <div>\n    <h1></h1>\n    <slot name=\"content\"></slot>\n    <button>查看全文</button>\n  </div>",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1,
+   "ctx": "mplate = document.createElement(\"template\");\ntemplate.innerHTML = `\n  ⟦…⟧\n`;\n\nclass BlogPost extends HTMLElement {\n  constr"
+  },
+  {
+   "id": "s2",
+   "t": "如果是在 js 中传递的 title 属性则不能在构造函数中直接获取，因为初始化时属性可能还没添加到组件中，需要监听它的变化，",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "使用 attributeChangedCallback 生命周期方法",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "this.titleEle.textContent = this.getAttribute(\"title\");",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "*\n   * 按钮点击事件，控制是否显示全文。",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "隐藏全文",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1,
+   "ctx": "article.innerHTML = this.content;\n      this.buttonEle.textContent = \"⟦…⟧\";\n    } else {\n      this.article.innerHTML = thi"
+  },
+  {
+   "id": "s7",
+   "t": "查看全文",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1,
+   "ctx": "cle.innerHTML = this.getExcept();\n      this.buttonEle.textContent = \"⟦…⟧\";\n    }\n  }\n\n  /**\n   * 当 slot 被替换为实际的 article 元素"
+  },
+  {
+   "id": "s8",
+   "t": "*\n   * 当 slot 被替换为实际的 article 元素时，保存 article 元素实例\n   * 和全文内容，再把原文改成摘要形式。",
+   "k": [
+    "js-commentaire-bloc"
+   ],
+   "f": [
+    "BlogPost.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "blog-post",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "BlogPost.js",
+    "PostList.js"
+   ],
+   "n": 2,
+   "ctx": ".titleEle.textContent = newValue;\n    }\n  }\n}\n\ncustomElements.define(\"⟦…⟧\", BlogPost);\n"
+  },
+  {
+   "id": "s10",
+   "t": "<style>\n    div {\n      width: 375px;\n      margin: 0 auto;\n      display: grid;\n      grid-template-columns: 1fr;\n      gap: 48px;\n    }\n\n    article {\n      font-family: Verdana;\n      font-size: 14px;\n      line-height: 22px;\n      color: hsl(0deg, 0%, 40%);\n    }\n  </style>\n  <div></div>",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "PostList.js"
+   ],
+   "n": 1,
+   "ctx": "mplate = document.createElement(\"template\");\ntemplate.innerHTML = `\n  ⟦…⟧\n`;\n\nclass PostList extends HTMLElement {\n  constr"
+  },
+  {
+   "id": "s11",
+   "t": "博客标题",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "PostList.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s12",
+   "t": "博客文章",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "PostList.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "post-list",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "PostList.js"
+   ],
+   "n": 1,
+   "ctx": " article.innerHTML = post.body;\n    });\n  }\n}\n\ncustomElements.define(\"⟦…⟧\", PostList);\n"
+  },
+  {
+   "id": "s14",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "type 必须为 module，否则变量名会冲突",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+.total, .coin-text { opacity: .88 !important; }
+/* l'onglet actif est posé sur une carte blanche (::before) : fond blanc explicite sous le texte, rendu identique */
+.active .coin-text { background-color: #fff !important; color: #3b37de !important; }
+.intro-content { color: rgba(0,0,0,.7) !important; }

@@ -1,0 +1,76 @@
+{
+ "projet": "05-button-hover-border-drawing-effect",
+ "titre_auteur": "按钮Hover边框绘制特效",
+ "fichiers": [
+  "index.html",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Static Template",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "按钮",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "Core part of the animation",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "if reverse animation is needed, use transition instead of keyframes",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": ".rectangle {\n  stroke-width: 8px;\n  stroke: #ff6348;\n  fill: transparent;\n  stroke-dasharray: 100 500;\n  stroke-dashoffset: -372;\n  transition-property: all;\n  transition-duration: 0.5s;\n}",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": ".button-wrapper:hover .rectangle {\n\n  stroke-dasharray: 600;\n  stroke-dashoffset: 0;\n  stroke-width: 2;\n}",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

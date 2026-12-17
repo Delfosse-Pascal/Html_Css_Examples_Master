@@ -1,0 +1,53 @@
+{
+ "projet": "56-animation-button",
+ "titre_auteur": "按钮 Hover 五彩阴影特效",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Colorful Glowing Button",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "z-index 创建了一个新的 stacking context，这样它就能放在 button 的下边。\n        因为 ::before 和 ::after 是在原元素本身内部创建新的元素。\n        如果想把伪元素的背景覆盖到父元素上边，需要给 button 设置 z-index: 1",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": ".glowing-button:hover {\n        box-shadow: 0 0 30px #ff0000, 0 0 40px #47ff00, 0 0 50px #2b65ff;\n      }",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "Button",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

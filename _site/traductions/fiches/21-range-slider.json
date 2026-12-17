@@ -1,0 +1,6 @@
+{
+ "titre": "Curseur de valeur personnalisé",
+ "famille": "boutons",
+ "description": "Un curseur (input range) relooké avec une piste en dégradé violet, un bouton rouge et une bulle qui affiche la valeur choisie. Le style natif est désactivé en CSS (appearance: none, ::-webkit-slider-thumb) et quelques lignes de JavaScript mettent la bulle à jour.",
+ "conseil": "Faites glisser le bouton rouge et regardez la valeur changer dans la bulle."
+}

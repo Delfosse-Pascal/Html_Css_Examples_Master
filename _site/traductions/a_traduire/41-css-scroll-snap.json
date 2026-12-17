@@ -1,0 +1,273 @@
+{
+ "projet": "41-css-scroll-snap",
+ "titre_auteur": "CSS 滚动贴合",
+ "fichiers": [
+  "base.css",
+  "fullscreen-snap-proximity.html",
+  "fullscreen-snap-x.html",
+  "fullscreen-snap-y-padding.html",
+  "fullscreen-snap-y.html",
+  "index.html",
+  "list-scroll-y.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "装饰性样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "base.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "CSS Scroll Snap 近似贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "核心样式",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html",
+    "fullscreen-snap-x.html",
+    "fullscreen-snap-y-padding.html",
+    "fullscreen-snap-y.html",
+    "list-scroll-y.html"
+   ],
+   "n": 5
+  },
+  {
+   "id": "s4",
+   "t": "scroll-snap-type: y mandatory;",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "需要把滚动条设置到直接父容器，scroll-snap-type 才能生效，默认是在 body 上，现在是 main 上",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "假如第3个部分非常长",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "页面内容1",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html",
+    "fullscreen-snap-x.html",
+    "fullscreen-snap-y-padding.html",
+    "fullscreen-snap-y.html"
+   ],
+   "n": 4
+  },
+  {
+   "id": "s8",
+   "t": "页面内容2",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html",
+    "fullscreen-snap-x.html",
+    "fullscreen-snap-y-padding.html",
+    "fullscreen-snap-y.html"
+   ],
+   "n": 4
+  },
+  {
+   "id": "s9",
+   "t": "页面内容3",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html",
+    "fullscreen-snap-x.html",
+    "fullscreen-snap-y-padding.html",
+    "fullscreen-snap-y.html"
+   ],
+   "n": 4
+  },
+  {
+   "id": "s10",
+   "t": "页面内容4",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-proximity.html",
+    "fullscreen-snap-x.html",
+    "fullscreen-snap-y-padding.html",
+    "fullscreen-snap-y.html"
+   ],
+   "n": 4
+  },
+  {
+   "id": "s11",
+   "t": "CSS Scroll Snap 水平贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-x.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s12",
+   "t": "CSS Scroll Snap 贴合间距",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-y-padding.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s13",
+   "t": "H1标题",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-y-padding.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s14",
+   "t": "CSS Scroll Snap 垂直",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "fullscreen-snap-y.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s15",
+   "t": "需要把滚动条设置到直接父容器，\n        scroll-snap-type 才能生效，\n        默认是在 body 上，现在是 main 上",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "fullscreen-snap-y.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s16",
+   "t": "CSS 滚动贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s17",
+   "t": "垂直贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s18",
+   "t": "水平贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s19",
+   "t": "近似贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s20",
+   "t": "贴合间距",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s21",
+   "t": "Ul 列表贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s22",
+   "t": "CSS Scroll Snap Ul 列表贴合",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "list-scroll-y.html"
+   ],
+   "n": 1
+  }
+ ]
+}

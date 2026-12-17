@@ -1,0 +1,111 @@
+{
+ "projet": "52-day-night-toggle-button",
+ "titre_auteur": "白天黑夜切换按钮",
+ "fichiers": [
+  "index.html",
+  "script.js",
+  "style.css"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CodePen - Day-night-toggle-button",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "partial:index.partial.html",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "- 修改 [Naokuo](https://www.naokuo.top/posts/1c3b759a)",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "partial",
+   "k": [
+    "html-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "data-theme",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "script.js"
+   ],
+   "n": 3,
+   "ctx": "document.body.setAttribute(\"⟦…⟧\", \"light\"); //按钮状态默认为白天\nconst BUTTON = document.q"
+  },
+  {
+   "id": "s6",
+   "t": "按钮状态默认为白天",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "script.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "判断是否白天黑夜;",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "script.js"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "白天默认背景颜色",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "夜间默认背景颜色",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "style.css"
+   ],
+   "n": 1
+  }
+ ]
+}

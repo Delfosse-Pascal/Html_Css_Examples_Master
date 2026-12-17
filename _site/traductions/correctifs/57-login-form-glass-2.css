@@ -1,0 +1,5 @@
+/* formulaire de verre sur ciel clair : voile bleu nuit + ombre portée sous le texte blanc */
+.container { background: rgba(8,32,64,.5) !important; }
+h2, label, input[type="text"], input[type="password"] { text-shadow: 0 1px 3px rgba(0,0,0,.6) !important; }
+.btn { background: linear-gradient(135deg, #0873b0, #035ad6) !important; color: #fff !important; }
+.btn:hover { background: linear-gradient(135deg, #035ad6, #0873b0) !important; }

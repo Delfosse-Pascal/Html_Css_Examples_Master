@@ -1,0 +1,6 @@
+{
+ "titre": "Bouton cyberpunk à effet glitch",
+ "famille": "effets",
+ "description": "Un bouton de style cyberpunk qui se met à « bugger » au survol : tranches décalées et couleurs qui sautent. L’effet combine des pseudo-éléments, clip-path et une animation CSS par images clés.",
+ "conseil": "Survolez le bouton « Nouvelle partie »."
+}

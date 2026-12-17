@@ -1,0 +1,22 @@
+{
+ "s1": "Tableau des kana japonais (gojūon)",
+ "s2": "Définition du motif craie (pattern), d’après :",
+ "s4": "Fin de la définition du motif craie (pattern)",
+ "s5": "Conteneur du tableau des kana",
+ "s6": "Élément de ligne",
+ "s7": "Case d’un son",
+ "s8": "Gère le retournement recto/verso",
+ "s9": "Hiragana",
+ "s12": "Katakana",
+ "s148": "Fin du tableau des kana",
+ "s149": "Appliquer le motif effet craie",
+ "s150": "Activer l’espace 3D",
+ "s151": "Mise en page de base",
+ "s152": "Durée de l’effet de retournement",
+ "s153": "Conserver l’espace 3D",
+ "s154": "Kana",
+ "s155": "Masquer la face arrière en 3D",
+ "s156": "Retourner la carte",
+ "s157": "Adaptation aux écrans",
+ "s158": "Sous 650 px de large, l’effet gêne la lecture : on le désactive"
+}

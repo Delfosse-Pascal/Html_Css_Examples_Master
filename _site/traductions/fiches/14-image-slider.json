@@ -1,0 +1,6 @@
+{
+ "titre": "Carrousel d’images plein écran",
+ "famille": "3d-canvas",
+ "description": "Trois grandes photos de villes (Pékin, Tokyo, New York) défilent avec leur description. JavaScript change la diapositive active toutes les 5 secondes, et des transitions CSS gèrent le fondu de l’image et la montée du texte.",
+ "conseil": "Cliquez sur les flèches pour changer d’image, ou attendez le défilement automatique."
+}

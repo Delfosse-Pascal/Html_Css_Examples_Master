@@ -1,0 +1,31 @@
+{
+ "projet": "29-resizable-element",
+ "titre_auteur": "可缩放元素",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "Layer 1",
+   "k": [
+    "attribut:data-name"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  }
+ ]
+}

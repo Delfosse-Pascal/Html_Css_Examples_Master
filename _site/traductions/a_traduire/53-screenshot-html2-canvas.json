@@ -1,0 +1,120 @@
+{
+ "projet": "53-screenshot-html2-canvas",
+ "titre_auteur": "前端截图功能实现",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "Document",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "这是一个标题",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "这里是一些文字内容。",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "咖啡厅",
+   "k": [
+    "attribut:alt"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "截图",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "选择需要截图的元素",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s7",
+   "t": "使用 html2canvas 截图",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s8",
+   "t": "将生成的截图添加到页面",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s9",
+   "t": "将截图保存为图片",
+   "k": [
+    "js-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s10",
+   "t": "image/png",
+   "k": [
+    "js-chaine"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1,
+   "ctx": "\n\n            // 将截图保存为图片\n            let imgData = canvas.toDataURL(\"⟦…⟧\");\n            let link = document.createElement("
+  }
+ ]
+}

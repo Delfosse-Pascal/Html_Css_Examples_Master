@@ -1,0 +1,6 @@
+{
+ "titre": "Ombre en dégradé",
+ "famille": "effets",
+ "description": "Une carte sombre est entourée d’un halo multicolore. L’astuce CSS : un pseudo-élément ::before rempli d’un dégradé, placé derrière la carte et fortement flouté avec filter: blur().",
+ "conseil": "Admirez le halo coloré qui déborde de la carte sur le fond noir."
+}

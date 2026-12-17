@@ -1,0 +1,6 @@
+{
+ "titre": "Bouton d’envoi animé",
+ "famille": "boutons",
+ "description": "Un bouton d’envoi de fichier qui simule un téléversement : la flèche s’anime, une barre de progression avance, puis une coche se dessine. Les tracés SVG sont animés en CSS et la progression est pilotée en JavaScript avec requestAnimationFrame.",
+ "conseil": "Cliquez sur le bouton et patientez cinq secondes jusqu’à l’apparition de la coche."
+}

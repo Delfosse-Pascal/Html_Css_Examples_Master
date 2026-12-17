@@ -1,0 +1,6 @@
+{
+ "titre": "Menu responsive avec bouton hamburger",
+ "famille": "navigation",
+ "description": "Une barre de navigation qui, sur petit écran, se replie en bouton « hamburger » ouvrant un tiroir latéral dont les liens glissent un à un. Media queries CSS, transitions et quelques lignes de JavaScript.",
+ "conseil": "Réduisez la fenêtre sous 768 pixels de large, puis cliquez sur le bouton hamburger."
+}

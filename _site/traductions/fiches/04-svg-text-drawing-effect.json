@@ -1,0 +1,6 @@
+{
+ "titre": "Texte SVG qui se dessine",
+ "famille": "effets",
+ "description": "Le mot « Fenghua » se trace trait par trait, puis ses contours changent lentement de couleur. Un texte SVG animé en CSS (stroke-dasharray, stroke-dashoffset) et un dégradé SVG animé avec l’élément animate.",
+ "conseil": "Rechargez la page pour revoir le tracé des lettres."
+}

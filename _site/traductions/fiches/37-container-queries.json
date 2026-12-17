@@ -1,0 +1,6 @@
+{
+ "titre": "Requêtes de conteneur en CSS",
+ "famille": "mise-en-page",
+ "description": "Deux cartes identiques passent d’une mise en page sur deux colonnes à une seule colonne selon la largeur de leur propre conteneur, et non celle de la fenêtre : c’est le principe des requêtes CSS @container.",
+ "conseil": "Rétrécissez la fenêtre : chaque carte bascule sur une colonne à un seuil différent."
+}

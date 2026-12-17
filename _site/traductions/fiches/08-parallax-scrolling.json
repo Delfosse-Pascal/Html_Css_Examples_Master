@@ -1,0 +1,6 @@
+{
+ "titre": "Défilement parallaxe en CSS pur",
+ "famille": "effets",
+ "description": "Pendant la lecture d’un grand texte classique chinois, l’image d’en-tête défile plus lentement que le contenu, ce qui crée une impression de profondeur. Tout se fait en CSS, avec la perspective et un léger recul sur l’axe z (translateZ et scale).",
+ "conseil": "Faites défiler la page et observez l’image d’en-tête glisser plus lentement que le texte."
+}

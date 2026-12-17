@@ -1,0 +1,6 @@
+{
+ "titre": "La notation de couleur HSL",
+ "famille": "mise-en-page",
+ "description": "Trois séries de bandes colorées montrent comment la fonction CSS hsl() fait varier une couleur : l’opacité pour le vert, la luminosité pour le bleu, la saturation pour le violet. Chaque bande affiche sa propre valeur.",
+ "conseil": "Comparez les bandes d’une même série pour voir l’effet de chaque paramètre."
+}

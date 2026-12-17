@@ -1,0 +1,6 @@
+{
+ "titre": "Moteur physique de collisions",
+ "famille": "3d-canvas",
+ "description": "Des balles de tailles et de masses différentes tombent, rebondissent sur les bords et s’entrechoquent de façon réaliste. Un petit moteur physique en JavaScript (vecteurs, gravité, échange de vitesses lors des chocs) dessiné sur un canvas.",
+ "conseil": "Rechargez la page pour relancer la simulation et repérez les balles qui changent de couleur en se touchant."
+}

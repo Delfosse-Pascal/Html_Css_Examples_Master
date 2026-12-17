@@ -1,0 +1,6 @@
+{
+ "titre": "Défilement horizontal à la molette",
+ "famille": "navigation",
+ "description": "Trois pages colorées placées côte à côte : quelques lignes de JavaScript interceptent la molette de la souris (événement wheel) et la transforment en défilement horizontal.",
+ "conseil": "Tournez la molette de la souris pour faire défiler les pages de gauche à droite."
+}

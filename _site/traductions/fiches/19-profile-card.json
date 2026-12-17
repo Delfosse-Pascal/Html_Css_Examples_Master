@@ -1,0 +1,6 @@
+{
+ "titre": "Carte de profil à onglets",
+ "famille": "interfaces",
+ "description": "Une carte de visite en ligne avec photo, présentation et parcours professionnel répartis en deux onglets. Mise en page en CSS Grid ; le soulignement de l’onglet actif et le fondu entre sections sont animés avec JavaScript et CSS.",
+ "conseil": "Cliquez sur les onglets « Profil » et « Expérience »."
+}

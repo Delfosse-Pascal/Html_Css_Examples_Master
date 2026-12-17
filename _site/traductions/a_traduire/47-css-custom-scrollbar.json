@@ -1,0 +1,75 @@
+{
+ "projet": "47-css-custom-scrollbar",
+ "titre_auteur": "CSS 自定义滚动条样式",
+ "fichiers": [
+  "index.html"
+ ],
+ "segments": [
+  {
+   "id": "s1",
+   "t": "CSS 自定义滚动条",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s2",
+   "t": "标准的 scroll bar 属性，还未发布",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s3",
+   "t": "body {\n        scrollbar-color: black;\n        scrollbar-width: thin | auto | none; \n      }",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s4",
+   "t": "IE",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s5",
+   "t": "body {\n        scrollbar-face-color: #00ff00;\n        scrollbar-track-color: #ff0000;\n      }",
+   "k": [
+    "css-commentaire"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 1
+  },
+  {
+   "id": "s6",
+   "t": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam dolore\n          animi labore nesciunt delectus nulla repellat earum voluptatem,\n          exercitationem eveniet necessitatibus architecto molestias expedita\n          similique soluta deserunt! Harum, totam debitis.",
+   "k": [
+    "texte"
+   ],
+   "f": [
+    "index.html"
+   ],
+   "n": 62
+  }
+ ]
+}

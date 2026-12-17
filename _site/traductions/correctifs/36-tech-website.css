@@ -1,0 +1,2 @@
+/* texte noir sur la partie blanche de l'illustration (la boîte de l'image passe dessous) : halo blanc, invisible sur blanc */
+nav a, .description { text-shadow: 0 0 2px #fff, 0 0 5px #fff !important; }
